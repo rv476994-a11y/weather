@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Now</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">WEATHER FORECAST</p>
+      <h1>Weather Now</h1>
+      <p class="subtitle">Find current conditions and a five-day forecast.</p>
+    </header>
+
+    <form id="search-form" class="search-form">
+      <label class="sr-only" for="city-input">Enter a city</label>
+      <input id="city-input" type="text" placeholder="Enter city name..." autocomplete="off">
+      <button id="search-button" type="submit">Search</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <section id="current-weather" class="current-card" aria-label="Current weather"></section>
+    <section class="forecast-section">
+      <h2>5-Day Forecast</h2>
+      <div id="forecast" class="forecast-grid"></div>
+    </section>
+    <footer>Weather data provided by Open-Meteo.</footer>
+  </main>
+</body>
+</html>
